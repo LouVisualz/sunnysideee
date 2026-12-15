@@ -301,3 +301,5 @@ body.locked { overflow: hidden; }
 .cc-line { font-size: 14px; color: var(--mute); padding: 10px 12px; border-radius: 12px; border: 1px dashed var(--line-2); }
 .cc-line b { color: var(--ink); }
 @media (max-width: 860px) { .cc-groups { grid-template-columns: 1fr; } }
+
+.snow { position: fixed !important; top: 0; left: 0; width: 100vw !important; height: 100vh !important; z-index: 30; pointer-events: none; }
