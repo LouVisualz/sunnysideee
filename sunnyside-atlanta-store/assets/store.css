@@ -303,3 +303,4 @@ body.locked { overflow: hidden; }
 @media (max-width: 860px) { .cc-groups { grid-template-columns: 1fr; } }
 
 .snow { position: fixed !important; top: 0; left: 0; width: 100vw !important; height: 100vh !important; z-index: 30; pointer-events: none; }
+.snow { display: block !important; }
