@@ -75,7 +75,7 @@
             var l = $('#lights'), cols = ['#ff3a52', '#2fbf71', '#ffd166', '#f2f3f7'], html = '';
             for (var i = 0; i < 60; i++) html += '<i style="left:' + (i * 1.7 + .6) + '%;background:' + cols[i % 4] + ';box-shadow:0 0 10px ' + cols[i % 4] + ';animation-delay:' + (i % 5) * .45 + 's"></i>';
             l.innerHTML = html; l.hidden = false;
-            if (!reduceMotion) snow();
+            snow();
         }
     }
     function snow() {
