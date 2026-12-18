@@ -206,7 +206,7 @@
         $('#footCats').addEventListener('click', function (e) { var a = e.target.closest('[data-jump]'); if (a) { active = a.getAttribute('data-jump'); renderChips(); renderGrid(); } });
         document.addEventListener('click', function (e) {
             var add = e.target.closest('[data-add]');
-            if (add) { e.preventDefault(); if (inBasket(add.getAttribute('data-add'))) openDrawer(); else location.href = String(S.tebexDomain || 'https://sunnysideatlanta.tebex.io').replace(/\/$/, '') + '/package/' + add.getAttribute('data-add'); return; }
+            if (add) { e.preventDefault(); if (inBasket(add.getAttribute('data-add'))) openDrawer(); else addPackage(add.getAttribute('data-add'), add); return; }
             var open = e.target.closest('[data-open]');
             if (open) openProduct(open.getAttribute('data-open'));
         });
